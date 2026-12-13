@@ -1,4 +1,4 @@
-Token saver trims token use for every coding agent in Paseo, whichever provider it runs on.
+Usage optimizer trims token use for every coding agent in Paseo, whichever provider it runs on.
 
 It does two things. A server hook adds a short block of instructions to each interactive agent when it opens, asking it to read only what it needs, avoid re-reading files, summarise long tool output and keep replies brief. The same block tells an agent that creates Paseo sub-agents to read the profile list and pick the cheapest tier that fits each job (quick, default or deep). A composer button reads the text you are typing and suggests a reasoning effort (low, medium, high or xhigh) using the rules of the Effort Optimizer mod for Claude Code: simple or conversational prompts get low, work that is costly to get wrong gets high, and long, important jobs get xhigh. Pressing the button applies it to the composer.
 
