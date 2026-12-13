@@ -25,5 +25,11 @@
     "react-native": "0.81.5",
     "typescript": "^5.9.3",
     "zod": "^4.4.3"
+  },
+  "description": "Cuts token use across every provider with lean agent instructions, sub-agent profile guidance and an effort suggestion in the composer.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spacingmind/paseo-usage-optimizer.git"
   }
 }
